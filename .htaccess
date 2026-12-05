@@ -1,0 +1,3 @@
+<FilesMatch "^(config\.php|db\.php|schema\.sql|reservas\.json)$">
+    Require all denied
+</FilesMatch>

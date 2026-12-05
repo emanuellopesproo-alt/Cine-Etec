@@ -1,0 +1,343 @@
+[
+  {
+    "index": 0,
+    "name": "Pão de queijo da fazenda",
+    "path": "assets/pratos/prato-01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cheesebread.jpg",
+    "author": "Murilo manzini",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "filename": "Cheesebread.jpg"
+  },
+  {
+    "index": 1,
+    "name": "Bolo de fubá com erva-doce",
+    "path": "assets/pratos/prato-02.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cornmeal_cake.jpg",
+    "author": "Mauro Cateb",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "filename": "Cornmeal_cake.jpg"
+  },
+  {
+    "index": 2,
+    "name": "Pão caseiro com manteiga",
+    "path": "assets/pratos/prato-03.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Korb_mit_Br%C3%B6tchen.JPG",
+    "author": "3268zauber",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "filename": "Korb_mit_Brötchen.JPG"
+  },
+  {
+    "index": 3,
+    "name": "Cuscuz de milho do amanhecer",
+    "path": "assets/pratos/prato-04.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cuscuz_nordestino.jpg",
+    "author": "André Koehne",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "filename": "Cuscuz nordestino.jpg"
+  },
+  {
+    "index": 4,
+    "name": "Ovos mexidos cremosos",
+    "path": "assets/pratos/prato-05.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Scrambed_eggs.jpg",
+    "author": "Takeaway",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "filename": "Scrambed_eggs.jpg"
+  },
+  {
+    "index": 5,
+    "name": "Frutas, iogurte e granola",
+    "path": "assets/pratos/prato-06.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Fruit,_yogurt,_granola_(33887713066).jpg",
+    "author": "T.Tseng",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "filename": "Fruit, yogurt, granola (33887713066).jpg"
+  },
+  {
+    "index": 6,
+    "name": "Caldo de abóbora com gengibre",
+    "path": "assets/pratos/prato-07.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:K%C3%BCrbissuppe_mit_Kern%C3%B6l.JPG",
+    "author": "Wald1siedel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "filename": "Kürbissuppe_mit_Kernöl.JPG"
+  },
+  {
+    "index": 7,
+    "name": "Bolinho de mandioca com queijo",
+    "path": "assets/pratos/prato-08.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Croquetas_Caseras_(7068664101).jpg",
+    "author": "Jonathan Pincas from Leon, Spain",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "filename": "Croquetas_Caseras_(7068664101).jpg"
+  },
+  {
+    "index": 8,
+    "name": "Queijo coalho com melado",
+    "path": "assets/pratos/prato-09.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Queijo_coalho.jpg",
+    "author": "Thiago Parente Lima",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "filename": "Queijo_coalho.jpg"
+  },
+  {
+    "index": 9,
+    "name": "Broa com pasta de berinjela",
+    "path": "assets/pratos/prato-10.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Baba_Ganoush_05of05_(8735238183).jpg",
+    "author": "Breville USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "filename": "Baba_Ganoush_05of05_(8735238183).jpg"
+  },
+  {
+    "index": 10,
+    "name": "Galinhada dourada da Carol",
+    "path": "assets/pratos/prato-11.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Galinhada.jpg",
+    "author": "Sérgio Savaman Savarese",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "filename": "Galinhada.jpg"
+  },
+  {
+    "index": 11,
+    "name": "Costela de panela com mandioca",
+    "path": "assets/pratos/prato-12.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Vaca_atolada_(6413068449).jpg",
+    "author": "Emerson Pardo",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "filename": "Vaca_atolada_(6413068449).jpg"
+  },
+  {
+    "index": 12,
+    "name": "Frango caipira com quiabo",
+    "path": "assets/pratos/prato-13.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Almo%C3%A7o_em_Ouro_Preto.jpg",
+    "author": "Pablo.G.Lopes",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "filename": "Almoço em Ouro Preto.jpg"
+  },
+  {
+    "index": 13,
+    "name": "Lombo com molho de laranja",
+    "path": "assets/pratos/prato-14.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Roast_Pork_Loin_(4025108050).jpg",
+    "author": "snapzdc",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "filename": "Roast Pork Loin (4025108050).jpg"
+  },
+  {
+    "index": 14,
+    "name": "Tilápia na crosta de ervas",
+    "path": "assets/pratos/prato-15.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Grilled_Tilapia_-_Winneba.jpg",
+    "author": "Noahalorwu",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "filename": "Grilled Tilapia - Winneba.jpg"
+  },
+  {
+    "index": 15,
+    "name": "Feijão tropeiro do terreiro",
+    "path": "assets/pratos/prato-16.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Feijao_Tropeiro.jpg",
+    "author": "Jdorbrazil",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "filename": "Feijao_Tropeiro.jpg"
+  },
+  {
+    "index": 16,
+    "name": "Escondidinho de carne-seca",
+    "path": "assets/pratos/prato-17.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Escondidinho_de_carne_seca.jpg",
+    "author": "mpellegr from Barcelona, Spain",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "filename": "Escondidinho_de_carne_seca.jpg"
+  },
+  {
+    "index": 17,
+    "name": "Arroz carreteiro da casa",
+    "path": "assets/pratos/prato-18.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Arroz_Carreteiro_1.jpg",
+    "author": "Marcuskuhl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "filename": "Arroz Carreteiro 1.jpg"
+  },
+  {
+    "index": 18,
+    "name": "Abóbora assada com queijo e ervas",
+    "path": "assets/pratos/prato-19.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Roasted_Pumpkin,_Onion_and_Garlic.jpg",
+    "author": "Polonist",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "filename": "Roasted Pumpkin, Onion and Garlic.jpg",
+    "authorUrl": "https://www.polonist.com/"
+  },
+  {
+    "index": 19,
+    "name": "Moqueca de banana-da-terra",
+    "path": "assets/pratos/prato-20.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Moqueca_de_Banana_de_Vit%C3%B3ria.jpg",
+    "author": "Sintegrity",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "filename": "Moqueca de Banana de Vitória.jpg"
+  },
+  {
+    "index": 20,
+    "name": "Salada da horta com manga",
+    "path": "assets/pratos/prato-21.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Salad_platter.jpg",
+    "author": "fir0002  flagstaffotos [at] gmail.com\n\t\tCanon 20D + Canon 17-40mm f/4 L",
+    "license": "GFDL 1.2",
+    "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "filename": "Salad_platter.jpg"
+  },
+  {
+    "index": 21,
+    "name": "Polenta cremosa com cogumelos",
+    "path": "assets/pratos/prato-22.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Polenta_con_funghi.jpg",
+    "author": "FakirNL",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "filename": "Polenta con funghi.jpg"
+  },
+  {
+    "index": 22,
+    "name": "Farofa de banana e cebola",
+    "path": "assets/pratos/prato-23.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Farofa_brazil.jpg",
+    "author": "User Carioca",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "filename": "Farofa_brazil.jpg"
+  },
+  {
+    "index": 23,
+    "name": "Arroz, feijão e couve fininha",
+    "path": "assets/pratos/prato-24.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Rice_and_beans,_Hotel_in_Itatiaia.jpeg",
+    "author": "Henrique Dante de Almeida",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "filename": "Rice_and_beans,_Hotel_in_Itatiaia.jpeg"
+  },
+  {
+    "index": 24,
+    "name": "Doce de leite de colher",
+    "path": "assets/pratos/prato-25.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:DulceDeLeche.jpg",
+    "author": "audinou from Paris, France",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "filename": "DulceDeLeche.jpg"
+  },
+  {
+    "index": 25,
+    "name": "Doce de abóbora com coco",
+    "path": "assets/pratos/prato-26.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Colherada_de_Doce_de_Ab%C3%B3bora.jpg",
+    "author": "ViajantenoPlanetaTerra",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "filename": "Colherada de Doce de Abóbora.jpg"
+  },
+  {
+    "index": 26,
+    "name": "Pudim da casa",
+    "path": "assets/pratos/prato-27.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cremecaramel.jpg",
+    "author": "Popo le Chien",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "filename": "Cremecaramel.jpg"
+  },
+  {
+    "index": 27,
+    "name": "Arroz-doce com canela",
+    "path": "assets/pratos/prato-28.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Kheer_with_condensed_milk..JPG",
+    "author": "Shivangisj",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "filename": "Kheer_with_condensed_milk..JPG"
+  },
+  {
+    "index": 28,
+    "name": "Goiabada com queijo fresco",
+    "path": "assets/pratos/prato-29.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Bar_Guanabara_-_goiabada_com_queijo_(4774964565).jpg",
+    "author": "Monica Kaneko from Sao Paulo, Brasil",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "filename": "Bar Guanabara - goiabada com queijo (4774964565).jpg"
+  },
+  {
+    "index": 29,
+    "name": "Banana assada com farofa doce",
+    "path": "assets/pratos/prato-30.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Brennan%27s_Bananas_Foster_-_2011.jpg",
+    "author": "Kimberly Vardeman",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "filename": "Brennan's Bananas Foster - 2011.jpg"
+  },
+  {
+    "index": 30,
+    "name": "Café coado",
+    "path": "assets/pratos/prato-31.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Latte_and_dark_coffee.jpg",
+    "author": "Bex Walton",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "filename": "Latte_and_dark_coffee.jpg"
+  },
+  {
+    "index": 31,
+    "name": "Suco de abacaxi com hortelã",
+    "path": "assets/pratos/prato-32.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Batido_de_pi%C3%B1a.jpg",
+    "author": "El Mono Español",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "filename": "Batido_de_piña.jpg"
+  },
+  {
+    "index": 32,
+    "name": "Limonada com capim-santo",
+    "path": "assets/pratos/prato-33.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Lemonade_-_27682817724.jpg",
+    "author": "HarshLight",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "filename": "Lemonade_-_27682817724.jpg"
+  },
+  {
+    "index": 33,
+    "name": "Chás do entardecer",
+    "path": "assets/pratos/prato-34.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Glass_of_chamomile_tea.jpg",
+    "author": "Greg",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "filename": "Glass of chamomile tea.jpg"
+  }
+]

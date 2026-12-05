@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#505928" />
+    <title>Caeli Pars — O tempo tem outro ritmo aqui.</title>
+    <meta
+      name="description"
+      content="Hospedagem, natureza, aventura e bem-estar no Caeli Pars Hotel Fazenda. Conheça nossas acomodações e planeje sua estadia em poucos passos."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="assets/caeli.css?v=20261118-logo-2" />
+    <script src="site-config.js" defer></script>
+    <script src="catalogo.php" defer></script>
+    <script src="assets/caeli-core.js" defer></script>
+    <script src="assets/home.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+    <header class="header">
+      <nav class="container nav" aria-label="Navegação principal">
+        <a class="brand" href="index.html" aria-label="Caeli Pars — início"
+          ><img class="brand-logo" src="assets/logo-caeli-pars.png" alt="Caeli Pars — Hotel Fazenda" width="80" height="80" /></a>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-controls="navLinks"
+          aria-expanded="false"
+        >
+          Menu <span aria-hidden="true">☰</span>
+        </button>
+        <div class="nav-links" id="navLinks">
+          <a href="#hotel">O hotel</a><a href="#acomodacoes">Acomodações</a
+          ><a href="#experiencias">Experiências</a
+          ><a href="#restaurante">Restaurante</a
+          ><a class="btn" href="hospedagem.html"
+            >Planejar minha estadia
+            <span class="arrow" aria-hidden="true">↗</span></a
+          >
+        </div>
+      </nav>
+    </header>
+    <main id="conteudo">
+      <section class="hero" aria-labelledby="heroTitle">
+        <img
+          class="hero-image"
+          src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=2000&amp;q=85"
+          alt="Casa junto ao lago em uma paisagem cercada por natureza"
+          fetchpriority="high"
+        />
+        <div class="container">
+          <div class="hero-content">
+            <p class="eyebrow">Natureza, acolhimento e bons momentos</p>
+            <h1 id="heroTitle">O tempo tem<br />outro <em>ritmo aqui.</em></h1>
+            <p>
+              Troque a pressa pelo verde. Entre dias de aventura e pausas para
+              descansar, encontre o seu lugar no campo.
+            </p>
+            <div class="hero-actions">
+              <a class="btn light" href="hospedagem.html"
+                >Viver essa experiência
+                <span class="arrow" aria-hidden="true">↗</span></a
+              ><a class="text-link" href="#hotel"
+                >Explore o Caeli Pars <span aria-hidden="true">↓</span></a
+              >
+            </div>
+          </div>
+        </div>
+        <span class="hero-caption">Seu próximo respiro começa aqui</span>
+      </section>
+      <div class="container welcome-strip" aria-label="Experiências no hotel">
+        <div>Um refúgio. Muitas possibilidades.</div>
+        <div>
+          <span class="strip-number" aria-hidden="true">01</span>Hospedagem
+          acolhedora
+        </div>
+        <div>
+          <span class="strip-number" aria-hidden="true">02</span>Natureza e
+          aventura
+        </div>
+        <div>
+          <span class="strip-number" aria-hidden="true">03</span>Sabores e
+          bem-estar
+        </div>
+      </div>
+      <section class="section" id="hotel">
+        <div class="container intro-grid">
+          <div class="intro-photos">
+            <img
+              class="intro-main"
+              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;fit=crop&amp;w=850&amp;q=80"
+              alt="Arquitetura acolhedora em meio ao verde"
+              loading="lazy"
+            /><img
+              class="intro-small"
+              src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&amp;fit=crop&amp;w=450&amp;q=80"
+              alt="Caminhada em contato com a natureza"
+              loading="lazy"
+            />
+          </div>
+          <div class="intro-copy">
+            <p class="eyebrow">Bem-vindo ao Caeli Pars</p>
+            <h2>Mais perto da natureza.<br /><em>Mais perto de você.</em></h2>
+            <p>
+              Uma boa conversa, o ar fresco da manhã e a liberdade de não olhar
+              para o relógio. A vida no campo convida a aproveitar o que faz
+              bem.
+            </p>
+            <p>
+              No Caeli Pars, você escolhe como viver seus dias: em uma trilha, à
+              mesa, no SPA ou no conforto da sua acomodação. Nós ajudamos a
+              preparar cada detalhe.
+            </p>
+            <a class="text-link" href="#acomodacoes"
+              >Encontre seu lugar
+              <span class="arrow" aria-hidden="true">↗</span></a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="section stays-section" id="acomodacoes">
+        <div class="container">
+          <div class="section-top">
+            <div>
+              <p class="eyebrow">Acomodações</p>
+              <h2>Para ficar.<br /><em>Para se sentir em casa.</em></h2>
+            </div>
+            <p>
+              Do descanso a dois aos dias em família, escolha o espaço que
+              combina com a sua viagem.
+            </p>
+          </div>
+          <div class="stay-grid" id="stayCards">
+            <p class="empty-note">Carregando acomodações…</p>
+          </div>
+          <div class="package-note">
+            <p>
+              Quer ficar um pouco mais? Conheça os pacotes de
+              <strong>5 dias e 4 noites.</strong>
+            </p>
+            <a class="text-link" href="hospedagem.html?modalidade=pacote"
+              >Ver pacotes <span class="arrow" aria-hidden="true">↗</span></a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="section" id="experiencias">
+        <div class="container">
+          <div class="section-top">
+            <div>
+              <p class="eyebrow">Experiências</p>
+              <h2>Seu dia, <em>do seu jeito.</em></h2>
+            </div>
+            <p>
+              Um pouco de adrenalina, um encontro com a natureza ou uma pausa só
+              sua.
+            </p>
+          </div>
+          <div class="experience-grid">
+            <a class="experience-card" href="hospedagem.html?categoria=Aventura"
+              ><img
+                src="https://images.unsplash.com/photo-1551632811-561732d1e306?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                alt="Grupo explorando uma trilha na natureza"
+                loading="lazy"
+              />
+              <div class="experience-copy">
+                <p class="eyebrow">Explore</p>
+                <h3>Caminhos que<br />viram memórias.</h3>
+                <p>
+                  Trilhas guiadas, tirolesa, passeio a cavalo e circuito de
+                  aventura.
+                </p>
+                <span>Escolher minhas aventuras ↗</span>
+              </div></a
+            ><a class="experience-card" href="hospedagem.html?categoria=SPA"
+              ><img
+                src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&amp;fit=crop&amp;w=650&amp;q=80"
+                alt="Ambiente tranquilo preparado para um momento de SPA"
+                loading="lazy"
+              />
+              <div class="experience-copy">
+                <p class="eyebrow">Desacelere</p>
+                <h3>Uma pausa<br />para se cuidar.</h3>
+                <p>
+                  Day Spa, massagens e tratamentos para renovar os sentidos.
+                </p>
+                <span>Conhecer o SPA ↗</span>
+              </div></a
+            ><a class="experience-card" href="hospedagem.html?modalidade=visita"
+              ><img
+                src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&amp;fit=crop&amp;w=650&amp;q=80"
+                alt="Piscina ao ar livre cercada por vegetação"
+                loading="lazy"
+              />
+              <div class="experience-copy">
+                <p class="eyebrow">Aproveite</p>
+                <h3>Um dia inteiro<br />de coisas boas.</h3>
+                <p>
+                  Day Use, piscina e recreação infantil. Venha mesmo sem se
+                  hospedar.
+                </p>
+                <span>Planejar minha visita ↗</span>
+              </div></a
+            >
+          </div>
+          <details class="service-detail">
+            <summary>Explore todos os serviços e valores</summary>
+            <div class="catalog-groups" id="fullCatalog">
+              <p>Carregando tabela…</p>
+            </div>
+            <p class="empty-note">
+              Selecione participações, sessões ou locações na reserva. A equipe
+              confirma horários e disponibilidade.
+            </p>
+          </details>
+        </div>
+      </section>
+      <section class="section restaurant-section" id="restaurante">
+        <div class="container restaurant-layout">
+          <figure class="chef-preview">
+            <img
+              class="restaurant-photo chef-photo"
+              src="assets/chef-isabelli-atual.png"
+              alt="Chef Carol, da cozinha Caeli Pars"
+              width="1024"
+              height="1536"
+              loading="lazy"
+            />
+            <figcaption>
+              <span>À frente dos nossos sabores</span
+              ><strong>Chef Carol</strong
+              ><a href="cardapio.html#chef">Conheça sua inspiração ↗</a>
+            </figcaption>
+          </figure>
+          <div class="restaurant-copy">
+            <p class="eyebrow">À mesa no Caeli Pars</p>
+            <h2>O sabor de ficar<br /><em>mais um pouco.</em></h2>
+            <p>
+              A cozinha da chef Carol convida a saborear o campo: galinhada
+              com açafrão-da-terra, costela de panela com mandioca e abóbora
+              assada com queijo. Para terminar, um doce de leite com gosto de
+              infância.
+            </p>
+            <p>
+              Do pão de queijo quentinho ao almoço sem pressa, descubra uma
+              seleção de pratos inspirados na vida na fazenda. Nosso restaurante
+              também recebe você sem hospedagem.
+            </p>
+            <div id="mealList"></div>
+            <div class="restaurant-actions-row">
+              <a class="btn light" href="cardapio.html"
+                >Explorar o cardápio
+                <span class="arrow" aria-hidden="true">↗</span></a
+              >
+              <button class="btn light" type="button" data-open-restaurant>
+                Reservar uma mesa
+                <span class="arrow" aria-hidden="true">↗</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="quiet-banner" id="agendamento">
+        <p class="eyebrow">Seu próximo capítulo</p>
+        <h2>
+          Alguns dias longe da rotina.<br /><em>Boas lembranças para levar.</em>
+        </h2>
+        <a class="btn" href="hospedagem.html"
+          >Começar minha reserva
+          <span class="arrow" aria-hidden="true">↗</span></a
+        >
+      </section>
+      <section class="section" id="duvidas">
+        <div class="container faq-grid">
+          <div>
+            <p class="eyebrow">Antes de chegar</p>
+            <h2>Vamos facilitar<br /><em>seus planos.</em></h2>
+            <p class="muted">O essencial para organizar a sua visita.</p>
+          </div>
+          <div>
+            <details>
+              <summary>Como funciona a solicitação de reserva?</summary>
+              <p>
+                Informe seus contatos, escolha a estadia e adicione
+                experiências. Antes de enviar, você confere todos os itens e o
+                orçamento. A equipe retorna para confirmar a disponibilidade e
+                os próximos passos.
+              </p>
+            </details>
+            <details>
+              <summary>O valor da hospedagem é por pessoa?</summary>
+              <p>
+                Não. A hospedagem é cobrada por acomodação. Há opções para até 2
+                adultos e até 4 pessoas. O Chalé Luxo recebe um casal.
+                Atividades e refeições são contratadas separadamente.
+              </p>
+            </details>
+            <details>
+              <summary>Quantas noites estão incluídas nos pacotes?</summary>
+              <p>
+                Os pacotes de 5 dias incluem 4 noites. Ao escolher um pacote,
+                sugerimos automaticamente a saída quatro noites após a entrada.
+              </p>
+            </details>
+            <details>
+              <summary>Posso visitar sem me hospedar?</summary>
+              <p>
+                Sim. Escolha “Só passar o dia” na reserva e selecione Day Use ou
+                os serviços desejados. Entrada e saída podem ser na mesma data.
+              </p>
+            </details>
+            <details>
+              <summary>Como são cobradas as refeições?</summary>
+              <p>
+                O café da manhã rural é cobrado por pessoa. Almoço e jantar são
+                por quilo, com valor final apurado pelo consumo. Consulte as
+                tarifas na seção do restaurante.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div>
+            <a class="brand" href="index.html"
+              ><img class="brand-logo" src="assets/logo-caeli-pars.png" alt="Caeli Pars — Hotel Fazenda" width="80" height="80" /></a>
+            <p>Natureza para respirar.<br />Momentos para guardar.</p>
+          </div>
+          <div class="footer-links">
+            <a href="#acomodacoes">Acomodações</a
+            ><a href="#experiencias">Experiências</a
+            ><a href="#restaurante">Restaurante</a
+            ><a href="cardapio.html">Cardápio</a
+            ><a href="hospedagem.html">Reservas</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© <span data-year>2026</span> Caeli Pars Hotel Fazenda</span
+          ><a href="reservas.php">Área da equipe ↗</a>
+        </div>
+      </div>
+    </footer>
+    <dialog id="restaurantDialog" aria-labelledby="restaurantTitle">
+      <div class="dialog-head">
+        <div>
+          <p class="eyebrow">Restaurante</p>
+          <h3 id="restaurantTitle">Um lugar à mesa.</h3>
+        </div>
+        <button
+          class="close-button"
+          type="button"
+          data-close-restaurant
+          aria-label="Fechar reserva do restaurante"
+        >
+          ×
+        </button>
+      </div>
+      <p class="muted">
+        Escolha a data e a refeição. Nossa equipe confirma a disponibilidade.
+      </p>
+      <form id="restaurantForm" action="agendar-restaurante.php" method="post">
+        <div class="form-grid">
+          <label class="field full"
+            ><span>Seu nome</span
+            ><input
+              name="nome"
+              autocomplete="name"
+              placeholder="Como podemos chamar você?"
+              maxlength="120"
+              required /></label
+          ><label class="field full"
+            ><span>Telefone / WhatsApp</span
+            ><input
+              name="telefone"
+              type="tel"
+              autocomplete="tel"
+              placeholder="(00) 00000-0000"
+              maxlength="40"
+              minlength="10"
+              required /></label
+          ><label class="field"
+            ><span>Data da visita</span
+            ><input name="data_reserva" type="date" required /></label
+          ><label class="field"
+            ><span>Pessoas</span
+            ><select name="pessoas_qtd" required>
+              <option value="">Selecione</option>
+            </select></label
+          ><label class="field full"
+            ><span>Refeição</span
+            ><select name="servico" required>
+              <option value="">Selecione</option>
+            </select></label
+          ><label class="field full"
+            ><span
+              >Algum pedido especial?
+              <span class="muted">(opcional)</span></span
+            ><textarea
+              name="observacoes"
+              placeholder="Horário preferido, restrições alimentares…"
+              maxlength="2000"
+            ></textarea>
+          </label>
+        </div>
+        <div class="form-total">
+          <span id="restaurantRate">Escolha uma refeição</span
+          ><strong id="restaurantTotal">—</strong>
+        </div>
+        <div
+          class="notice"
+          id="restaurantMessage"
+          role="status"
+          aria-live="polite"
+        ></div>
+        <button class="btn" type="submit">
+          Solicitar mesa <span class="arrow" aria-hidden="true">↗</span></button
+        ><a
+          class="btn outline"
+          id="restaurantWhatsapp"
+          target="_blank"
+          rel="noopener"
+          hidden
+          >Continuar no WhatsApp ↗</a
+        >
+      </form>
+    </dialog>
+    <noscript
+      ><p class="noscript">
+        Ative o JavaScript para consultar os preços e preencher a reserva.
+      </p></noscript
+    >
+  </body>
+</html>

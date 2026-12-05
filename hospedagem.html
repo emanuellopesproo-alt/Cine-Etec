@@ -1,0 +1,462 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#505928" />
+    <title>Planeje sua estadia — Caeli Pars</title>
+    <meta
+      name="description"
+      content="Planeje sua estadia no Caeli Pars em quatro etapas: seus dados, hospedagem, experiências e revisão do orçamento."
+    />
+    <link rel="stylesheet" href="assets/caeli.css?v=20261118-logo-2" />
+    <script src="site-config.js" defer></script>
+    <script src="catalogo.php" defer></script>
+    <script src="assets/caeli-core.js?v=20261120-datas" defer></script>
+    <script src="assets/hospedagem.js?v=20261120-datas" defer></script>
+  </head>
+  <body class="booking-page">
+    <a class="skip-link" href="#reserva">Pular para o formulário</a>
+    <header class="header">
+      <nav class="container nav" aria-label="Navegação da reserva">
+        <a class="brand" href="index.html"
+          ><img class="brand-logo" src="assets/logo-caeli-pars.png" alt="Caeli Pars — Hotel Fazenda" width="80" height="80" /></a><a class="booking-nav" href="index.html"
+          >← Voltar <span>para o site</span></a
+        >
+      </nav>
+    </header>
+    <main class="booking-shell" id="reserva">
+      <aside class="booking-intro">
+        <p class="eyebrow">Sua próxima pausa</p>
+        <h1>Dias leves.<br /><em>Planos simples.</em></h1>
+        <p>
+          Conte como imagina sua visita.<br />A gente cuida dos próximos passos.
+        </p>
+        <nav aria-label="Etapas da reserva">
+          <ol class="booking-steps">
+            <li>
+              <button
+                class="step-link"
+                type="button"
+                data-step-link="0"
+                aria-current="step"
+              >
+                <span class="step-number">01</span
+                ><span
+                  ><strong>Vamos nos conhecer</strong
+                  ><small>Seus dados de contato</small></span
+                >
+              </button>
+            </li>
+            <li>
+              <button
+                class="step-link"
+                type="button"
+                data-step-link="1"
+                disabled
+              >
+                <span class="step-number">02</span
+                ><span
+                  ><strong>Sua estadia</strong
+                  ><small>Acomodação e datas</small></span
+                >
+              </button>
+            </li>
+            <li>
+              <button
+                class="step-link"
+                type="button"
+                data-step-link="2"
+                disabled
+              >
+                <span class="step-number">03</span
+                ><span
+                  ><strong>Suas experiências</strong
+                  ><small>Escolha o seu ritmo</small></span
+                >
+              </button>
+            </li>
+            <li>
+              <button
+                class="step-link"
+                type="button"
+                data-step-link="3"
+                disabled
+              >
+                <span class="step-number">04</span
+                ><span
+                  ><strong>Confira e envie</strong
+                  ><small>Tudo pronto para começar</small></span
+                >
+              </button>
+            </li>
+          </ol>
+        </nav>
+        <div class="booking-help">
+          <strong>Uma reserva, com cuidado.</strong>
+          <p>
+            Sua solicitação será recebida pela nossa equipe. A disponibilidade e
+            os horários são confirmados no atendimento.
+          </p>
+          <a href="index.html#duvidas">Consulte as dúvidas frequentes ↗</a>
+        </div>
+      </aside>
+      <div class="booking-main">
+        <div class="form-loading" id="loadingMessage" role="status">
+          Preparando sua reserva…
+        </div>
+        <div class="booking-content" id="bookingContent" hidden>
+          <div class="wizard-panel">
+            <form
+              id="bookingForm"
+              action="agendar.php"
+              method="post"
+              novalidate
+            >
+              <fieldset class="step-panel" data-step="0">
+                <legend class="sr-only">Etapa 1: seus dados</legend>
+                <div class="wizard-heading">
+                  <p class="eyebrow">Etapa 01 de 04 · Seus dados</p>
+                  <h2 tabindex="-1">Primeiro, <em>olá.</em></h2>
+                  <p>
+                    Como podemos chamar você? Deixe seus contatos para nossa
+                    equipe acompanhar a sua reserva.
+                  </p>
+                </div>
+                <div class="form-grid">
+                  <label class="field full"
+                    ><span>Nome completo</span
+                    ><input
+                      name="nome"
+                      autocomplete="name"
+                      placeholder="Seu nome e sobrenome"
+                      minlength="3"
+                      maxlength="120"
+                      required /></label
+                  ><label class="field full"
+                    ><span>E-mail</span
+                    ><input
+                      name="email"
+                      type="email"
+                      autocomplete="email"
+                      placeholder="voce@exemplo.com"
+                      maxlength="160"
+                      required /></label
+                  ><label class="field full"
+                    ><span>Telefone / WhatsApp</span
+                    ><input
+                      name="telefone"
+                      type="tel"
+                      autocomplete="tel"
+                      placeholder="(00) 00000-0000"
+                      minlength="10"
+                      maxlength="40"
+                      required
+                    /><small
+                      >Informe o DDD para facilitar nosso contato.</small
+                    ></label
+                  >
+                </div>
+                <div class="contact-illustration">
+                  <span aria-hidden="true">↗</span>
+                  <div>
+                    <strong>Do seu jeito, do começo ao fim.</strong>
+                    <p>
+                      Nas próximas etapas, você escolhe a acomodação e as
+                      experiências. Pode voltar e ajustar tudo antes de enviar.
+                    </p>
+                  </div>
+                </div>
+              </fieldset>
+              <fieldset class="step-panel" data-step="1" hidden disabled>
+                <legend class="sr-only">Etapa 2: sua estadia</legend>
+                <div class="wizard-heading">
+                  <p class="eyebrow">Etapa 02 de 04 · Sua estadia</p>
+                  <h2 tabindex="-1">Encontre <em>seu lugar.</em></h2>
+                  <p>
+                    Uma escapada a dois, dias em família ou uma visita para
+                    aproveitar a fazenda.
+                  </p>
+                </div>
+                <div
+                  class="segmented"
+                  role="group"
+                  aria-label="Modalidade da visita"
+                >
+                  <button type="button" data-mode="diaria" aria-pressed="true">
+                    Diárias</button
+                  ><button
+                    type="button"
+                    data-mode="pacote"
+                    aria-pressed="false"
+                  >
+                    5 dias · 4 noites</button
+                  ><button
+                    type="button"
+                    data-mode="visita"
+                    aria-pressed="false"
+                  >
+                    Só passar o dia
+                  </button>
+                </div>
+                <div class="booking-options" id="stayOptions"></div>
+                <div class="form-grid">
+                  <label class="field full"
+                    ><span id="guestLabel">Hóspedes</span
+                    ><select name="hospedes" required>
+                      <option value="">Selecione a quantidade</option></select
+                    ><small id="capacityHint"
+                      >Escolha uma acomodação para conferir a capacidade.</small
+                    ></label
+                  ><label class="field"
+                    ><span id="checkinLabel">Entrada</span
+                    ><input type="text" name="checkin" placeholder="dd/mm/aaaa"
+                      inputmode="numeric" maxlength="10" pattern="[0-9]{2}/[0-9]{2}/[0-9]{4}"
+                      aria-describedby="dateHint" required /></label
+                  ><label class="field"
+                    ><span id="checkoutLabel">Saída</span
+                    ><input type="text" name="checkout" placeholder="dd/mm/aaaa"
+                      inputmode="numeric" maxlength="10" pattern="[0-9]{2}/[0-9]{2}/[0-9]{4}"
+                      aria-describedby="dateHint" required
+                  /></label>
+                  <p class="field full" id="dateHint">Digite dia, mês e ano completo (dd/mm/aaaa). A entrada pode ser reservada com até 1 ano de antecedência.</p>
+                </div>
+                <div class="notice" id="stayHint">
+                  O valor da hospedagem é por acomodação, não por pessoa.
+                </div>
+              </fieldset>
+              <fieldset class="step-panel" data-step="2" hidden disabled>
+                <legend class="sr-only">Etapa 3: experiências</legend>
+                <div class="wizard-heading">
+                  <p class="eyebrow">Etapa 03 de 04 · Experiências</p>
+                  <h2 tabindex="-1">Qual é <em>o seu ritmo?</em></h2>
+                  <p>
+                    Adicione o que combina com você. Escolha a quantidade de
+                    participações, sessões ou locações de cada serviço.
+                  </p>
+                </div>
+                <div
+                  class="services-tabs"
+                  role="group"
+                  aria-label="Filtrar experiências"
+                >
+                  <button
+                    type="button"
+                    data-category="Aventura"
+                    aria-pressed="true"
+                  >
+                    Aventura</button
+                  ><button
+                    type="button"
+                    data-category="SPA"
+                    aria-pressed="false"
+                  >
+                    SPA</button
+                  ><button
+                    type="button"
+                    data-category="Lazer"
+                    aria-pressed="false"
+                  >
+                    Lazer</button
+                  ><button
+                    type="button"
+                    data-category="Eventos"
+                    aria-pressed="false"
+                  >
+                    Eventos</button
+                  ><button
+                    type="button"
+                    data-category="selecionados"
+                    aria-pressed="false"
+                  >
+                    Selecionados <span id="selectedCount">0</span>
+                  </button>
+                </div>
+                <div id="serviceOptions"></div>
+                <p class="empty-note" id="emptyServices" hidden>
+                  Nenhum serviço selecionado. Explore as categorias para
+                  adicionar suas experiências.
+                </p>
+                <div class="notice" id="activitiesHint">
+                  As experiências são opcionais para quem se hospeda. Você
+                  também pode seguir sem adicionar.
+                </div>
+              </fieldset>
+              <fieldset class="step-panel" data-step="3" hidden disabled>
+                <legend class="sr-only">Etapa 4: conferir e enviar</legend>
+                <div class="wizard-heading">
+                  <p class="eyebrow">Etapa 04 de 04 · Revisão</p>
+                  <h2 tabindex="-1">Tudo pronto <em>para ir?</em></h2>
+                  <p>
+                    Confira os detalhes da sua solicitação. Sua reserva depende
+                    da confirmação de disponibilidade pela equipe.
+                  </p>
+                </div>
+                <div class="review-box">
+                  <header>
+                    <h3>Seus contatos</h3>
+                    <button type="button" class="edit-button" data-edit="0">
+                      Editar
+                    </button>
+                  </header>
+                  <div id="reviewContact"></div>
+                </div>
+                <div class="review-box">
+                  <header>
+                    <h3>Sua estadia</h3>
+                    <button type="button" class="edit-button" data-edit="1">
+                      Editar
+                    </button>
+                  </header>
+                  <div id="reviewStay"></div>
+                </div>
+                <div class="review-box">
+                  <header>
+                    <h3>Experiências</h3>
+                    <button type="button" class="edit-button" data-edit="2">
+                      Editar
+                    </button>
+                  </header>
+                  <ul class="review-services" id="reviewServices"></ul>
+                </div>
+                <div class="form-grid">
+                  <label class="field full"
+                    ><span>CPF do responsável pela reserva</span
+                    ><input
+                      name="cpf"
+                      inputmode="numeric"
+                      placeholder="000.000.000-00"
+                      maxlength="14"
+                      autocomplete="off"
+                      required
+                    /><small
+                      >Necessário para identificar o responsável e preparar o
+                      pagamento.</small
+                    ></label
+                  ><label class="field full"
+                    ><span
+                      >Quer contar algo mais?
+                      <span class="muted">(opcional)</span></span
+                    ><textarea
+                      name="observacoes"
+                      placeholder="Uma comemoração, preferência de horário ou necessidade especial…"
+                      maxlength="2000"
+                    ></textarea>
+                  </label>
+                </div>
+                <div class="form-total">
+                  <span>Total estimado</span><strong id="reviewTotal">—</strong>
+                </div>
+                <p class="empty-note" id="reviewConditions">
+                  A equipe confirma a disponibilidade. Refeições não estão
+                  incluídas neste orçamento.
+                </p>
+              </fieldset>
+              <div
+                class="notice error"
+                id="formError"
+                role="alert"
+                hidden
+              ></div>
+              <div class="wizard-actions">
+                <button
+                  class="btn text"
+                  type="button"
+                  id="previousButton"
+                  hidden
+                >
+                  ← Voltar</button
+                ><small id="stepFootnote"
+                  >Vamos começar pelos seus contatos.</small
+                ><button class="btn" type="button" id="nextButton">
+                  Continuar
+                  <span class="arrow" aria-hidden="true">→</span></button
+                ><button class="btn" type="submit" id="submitButton" hidden>
+                  Enviar solicitação
+                  <span class="arrow" aria-hidden="true">↗</span>
+                </button>
+              </div>
+            </form>
+            <section
+              class="success-panel"
+              id="successPanel"
+              hidden
+              aria-labelledby="successTitle"
+            >
+              <div class="success-icon" aria-hidden="true">✓</div>
+              <p class="eyebrow">Solicitação recebida</p>
+              <h2 id="successTitle" tabindex="-1">
+                O primeiro passo<br /><em>já está dado.</em>
+              </h2>
+              <p id="successMessage"></p>
+              <div class="success-code">
+                Anote o número da sua solicitação<strong
+                  id="reservationCode"
+                ></strong>
+              </div>
+              <div class="pix-panel" id="pixPanel" hidden>
+                <h3>Pagamento via Pix</h3>
+                <p id="paymentMessage"></p>
+                <img
+                  id="pixQr"
+                  alt="QR Code para pagamento da reserva"
+                  hidden
+                /><label class="field" id="pixCodeField" hidden
+                  ><span>Pix copia e cola</span
+                  ><textarea id="pixCode" readonly></textarea></label
+                ><button type="button" class="btn outline" id="copyPix" hidden>
+                  Copiar código Pix</button
+                ><a
+                  class="btn outline"
+                  id="paymentLink"
+                  target="_blank"
+                  rel="noopener"
+                  hidden
+                  >Abrir pagamento ↗</a
+                >
+              </div>
+              <div class="button-row">
+                <a
+                  class="btn"
+                  id="bookingWhatsapp"
+                  target="_blank"
+                  rel="noopener"
+                  >Continuar no WhatsApp ↗</a
+                ><a class="btn outline" href="index.html">Voltar para o site</a>
+              </div>
+              <p class="notice" id="copyMessage" role="status"></p>
+            </section>
+          </div>
+          <aside class="summary-card" aria-label="Resumo da sua reserva">
+            <img
+              class="summary-image"
+              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&amp;fit=crop&amp;w=600&amp;q=80"
+              alt="Uma pausa em meio ao verde"
+            />
+            <div class="summary-body">
+              <p class="eyebrow">Sua próxima boa lembrança</p>
+              <h3 id="summaryTitle">Seu plano começa aqui.</h3>
+              <p class="summary-empty" id="summaryEmpty">
+                Suas escolhas aparecem aqui ao longo da reserva.
+              </p>
+              <div id="summaryDetails"></div>
+              <div class="summary-services" id="summaryServices" hidden></div>
+              <div class="summary-total" aria-live="polite" aria-atomic="true">
+                <span>Total estimado</span><strong id="summaryTotal">—</strong>
+              </div>
+              <p class="summary-disclaimer" id="summaryDisclaimer">
+                Valores por acomodação e serviços escolhidos. Sujeito à
+                disponibilidade.
+              </p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </main>
+    <noscript
+      ><p class="noscript">
+        Ative o JavaScript para preencher a reserva por etapas.
+      </p></noscript
+    >
+  </body>
+</html>

@@ -1,0 +1,190 @@
+{
+  "hospedagens": [
+    {
+      "nome": "Hospedagem Diária - até 2 adultos",
+      "preco": 700,
+      "capacidade": 2,
+      "unidade": "acomodação / diária",
+      "descricao": "Cama de casal, banheiro privativo, TV e Wi-Fi."
+    },
+    {
+      "nome": "Hospedagem Diária - até 4 pessoas",
+      "preco": 1400,
+      "capacidade": 4,
+      "unidade": "acomodação / diária",
+      "descricao": "Cama de casal, camas de solteiro, banheiro privativo, TV e Wi-Fi."
+    },
+    {
+      "nome": "Chalé Luxo Diária",
+      "preco": 950,
+      "unidade": "chalé / diária",
+      "descricao": "Varanda privativa, hidromassagem e vista panorâmica. Para um casal.",
+      "capacidade": 2
+    },
+    {
+      "nome": "Hospedagem Pacote 5 dias - até 2 adultos",
+      "preco": 3000,
+      "capacidade": 2,
+      "unidade": "acomodação / pacote",
+      "descricao": "Cama de casal, banheiro privativo, TV e Wi-Fi. Pacote de 5 dias e 4 noites.",
+      "noites": 4
+    },
+    {
+      "nome": "Hospedagem Pacote 5 dias - até 4 pessoas",
+      "preco": 6500,
+      "capacidade": 4,
+      "unidade": "acomodação / pacote",
+      "descricao": "Cama de casal, camas de solteiro, banheiro privativo, TV e Wi-Fi. Pacote de 5 dias e 4 noites.",
+      "noites": 4
+    },
+    {
+      "nome": "Chalé Luxo Pacote 5 dias",
+      "preco": 4500,
+      "unidade": "chalé / pacote",
+      "descricao": "Varanda privativa, hidromassagem e vista panorâmica. Para um casal. Pacote de 5 dias e 4 noites.",
+      "capacidade": 2,
+      "noites": 4
+    }
+  ],
+  "servicos": [
+    {
+      "nome": "Day Spa",
+      "preco": 525,
+      "categoria": "SPA",
+      "descricao": "Pacote de tratamentos de relaxamento e cuidados pessoais."
+    },
+    {
+      "nome": "Massagem Relaxante (50 min)",
+      "preco": 185,
+      "categoria": "SPA",
+      "descricao": "Técnica corporal que promove relaxamento."
+    },
+    {
+      "nome": "Massagem Terapêutica",
+      "preco": 225,
+      "categoria": "SPA",
+      "descricao": "Tratamento focado no alívio de dores musculares."
+    },
+    {
+      "nome": "Massagem com Pedras quentes (60 min)",
+      "preco": 265,
+      "categoria": "SPA",
+      "descricao": "Massagem com pedras aquecidas para relaxamento."
+    },
+    {
+      "nome": "Drenagem Linfática (50 min)",
+      "preco": 225,
+      "categoria": "SPA",
+      "descricao": "Técnica que reduz a retenção de líquidos."
+    },
+    {
+      "nome": "Limpeza de Pele (60 min)",
+      "preco": 120,
+      "categoria": "SPA",
+      "descricao": "Procedimento facial que remove impurezas."
+    },
+    {
+      "nome": "Hidratação Facial (30 min)",
+      "preco": 120,
+      "categoria": "SPA",
+      "descricao": "Tratamento que nutre e hidrata a pele."
+    },
+    {
+      "nome": "Banho de Imersão (30 min)",
+      "preco": 175,
+      "categoria": "SPA",
+      "descricao": "Banho em água aquecida com sais ou ervas."
+    },
+    {
+      "nome": "Escalda-Pés (30 min)",
+      "preco": 80,
+      "categoria": "SPA",
+      "descricao": "Imersão dos pés em água morna com ervas ou sais."
+    },
+    {
+      "nome": "Sauna (30 min)",
+      "preco": 50,
+      "categoria": "SPA",
+      "descricao": "Ambiente de calor seco ou úmido para relaxamento."
+    },
+    {
+      "nome": "Day Use",
+      "preco": 120,
+      "categoria": "Lazer",
+      "descricao": "Acesso às áreas de lazer e espaços recreativos sem hospedagem."
+    },
+    {
+      "nome": "Passeio a Cavalo",
+      "preco": 80,
+      "categoria": "Aventura",
+      "descricao": "Passeio guiado pelas trilhas da fazenda com instrutores."
+    },
+    {
+      "nome": "Tirolesa",
+      "preco": 60,
+      "categoria": "Aventura",
+      "descricao": "Percurso suspenso com equipamentos certificados e monitores."
+    },
+    {
+      "nome": "Circuito de Aventura",
+      "preco": 120,
+      "categoria": "Aventura",
+      "descricao": "Combinação de tirolesa, trilhas e atividades recreativas na natureza."
+    },
+    {
+      "nome": "Trilha Ecológica Guiada",
+      "preco": 40,
+      "categoria": "Aventura",
+      "descricao": "Caminhada orientada pelas áreas naturais da fazenda."
+    },
+    {
+      "nome": "Recreação Infantil",
+      "preco": 35,
+      "categoria": "Lazer",
+      "descricao": "Atividades monitoradas para crianças, oficinas e brincadeiras rurais."
+    },
+    {
+      "nome": "Evento Corporativo",
+      "preco": 2500,
+      "categoria": "Eventos",
+      "unidade": "locação",
+      "descricao": "Espaço e estrutura para treinamentos, reuniões e confraternizações."
+    },
+    {
+      "nome": "Casamentos e Festas",
+      "preco": 8000,
+      "categoria": "Eventos",
+      "unidade": "locação",
+      "descricao": "Locação de espaços, apoio logístico e infraestrutura para eventos sociais."
+    },
+    {
+      "nome": "Serviço de Piscina",
+      "preco": 5,
+      "categoria": "Lazer",
+      "descricao": "Piscina para diversão, relaxamento e recreação com amigos e família."
+    }
+  ],
+  "restaurante": [
+    {
+      "nome": "Café da Manhã Rural",
+      "valor": "Café da manhã",
+      "preco": 49.9,
+      "unidade": "pessoa",
+      "descricao": "Buffet com pães artesanais, bolos, frutas, sucos naturais e produtos típicos."
+    },
+    {
+      "nome": "Almoço Rural",
+      "valor": "Almoço",
+      "preco": 77.99,
+      "unidade": "kg",
+      "descricao": "Refeição por quilo com pratos regionais, saladas, sobremesas e bebidas."
+    },
+    {
+      "nome": "Jantar Rural",
+      "valor": "Jantar",
+      "preco": 77.99,
+      "unidade": "kg",
+      "descricao": "Refeição por quilo com culinária regional e sobremesas artesanais."
+    }
+  ]
+}
